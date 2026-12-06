@@ -1,6 +1,6 @@
 # Support my work
 
-I build open-source local-first creative studios, strategy simulations, game-development automation, and experimental AI-assisted development systems.
+I build open-source local-first creative studios, game-development automation, and experimental AI-assisted development systems.
 
 A lot of the work starts as a personal experiment: solve a difficult problem, prove it works with real tests, then turn the useful parts into something reusable. GitHub Sponsors helps me spend more time on that cycle.
 
@@ -11,7 +11,6 @@ Support goes toward my **original development work**, including:
 - development, QA, and release engineering time;
 - open-source creative production tools (**Draft to Take**, **GameAssetStudio**);
 - game-development automation and testing infrastructure;
-- reusable strategy/simulation systems;
 - local GPU testing, storage, and build infrastructure;
 - documentation, tutorials, and public examples;
 - rights-cleared original projects and reusable open tooling where licensing allows it.
@@ -43,14 +42,6 @@ Open-source (`Apache-2.0`) local-first AI script-to-audio & storyboard studio fo
 ### [GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio)
 
 Open-source local 2D game asset studio — sprites, 4/8-directional Wan 2.2 animations, 47-tile autotiles, 2D normal-map lighting, game audio, Godot 4 live-sync, and 126 MCP tools.
-
-### [Void Reckoning Engine](https://github.com/JaySpiffy/void-reckoning-engine)
-
-Persistent 4X campaign and tactical combat simulation framework (`Python` + `Rust` core) focused on deterministic simulation, evolving factions, strategic AI, replays, and analytics.
-
-### [Mouse Warp](https://github.com/JaySpiffy/mouse-warp)
-
-GNOME Shell extension providing proportional mouse cursor mapping across monitors of different sizes on Linux/Wayland.
 
 ## Why I use AI-assisted development
 
