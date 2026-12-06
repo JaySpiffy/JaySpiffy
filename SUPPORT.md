@@ -9,7 +9,7 @@ A lot of the work starts as a personal experiment: solve a difficult problem, pr
 Support goes toward my **original development work**, including:
 
 - development, QA, and release engineering time;
-- open-source creative production tools (**Draft to Take**, **GameAssetStudio**);
+- open-source creative production studios (**Draft to Take**, **GameAssetStudio**);
 - game-development automation and testing infrastructure;
 - local GPU testing, storage, and build infrastructure;
 - documentation, tutorials, and public examples;
@@ -37,11 +37,11 @@ Stars, useful bug reports, testing feedback, sharing a demo, or simply showing a
 
 ### [Draft to Take](https://github.com/JaySpiffy/draft-to-take)
 
-Open-source (`Apache-2.0`) local-first AI script-to-audio & storyboard studio for Windows and Docker — multi-speaker script writing, local voice synthesis/prep, Whisper recording-to-script transcription, emotion direction, SFX/ambience/music, Cast & World continuity, multi-track timeline mixing, and audio/MP4 export.
+Open-source (`Apache-2.0`) local-first AI script-to-audio & storyboard studio for Windows (standalone installer) and Docker — multi-speaker script writing, Whisper recording-to-script transcription, local voice synthesis/prep (`IndexTTS2`, `OmniVoice`), Qwen3 emotion direction, Cast & World visual continuity, MOSS-SFX/ACE-Step sound design, multi-track timeline mixing, and audio/MP4 export.
 
-### [GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio)
+### [Game Asset Studio](https://github.com/JaySpiffy/GameAssetStudio)
 
-Open-source local 2D game asset studio — sprites, 4/8-directional Wan 2.2 animations, 47-tile autotiles, 2D normal-map lighting, game audio, Godot 4 live-sync, and 126 MCP tools.
+Open-source (`MIT`) local 2D & 2.5D game asset production suite — text-to-sprite & BiRefNet RGBA cutouts, 11-pose kits, `2dir`/`4dir`/`8dir` turnarounds, modular 2D skeletal rigs, Wan 2.2 14B sprite & VFX animations, 47-tile autotile worlds, 9-slice HUD layout builder, non-destructive pixel workbench with live 2D normal-map lighting, integrated game audio studio, Godot 4 / Unity / LDtk / Tiled exports, and a 126-tool MCP server for AI coding agents.
 
 ## Why I use AI-assisted development
 
