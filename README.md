@@ -1,10 +1,10 @@
 # James / JaySpiffy
 
-**I build ambitious local-first creative studios, strategy simulations, and game-development automation — mostly solo, with AI as a force multiplier.**
+**I build ambitious local-first creative studios and game-development automation — mostly solo, with AI as a force multiplier.**
 
 [![Sponsor JaySpiffy](https://img.shields.io/badge/GitHub%20Sponsors-Support%20the%20work-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JaySpiffy)
 
-I like taking ideas that normally need a full team — multi-track creative production suites, 2D game-asset pipelines, persistent strategy simulations, automated game testing — and seeing how far one builder can push them with disciplined, evidence-gated AI-assisted engineering.
+I like taking ideas that normally need a full team — multi-track creative production suites, 2D game-asset pipelines, automated game testing, local AI workflows — and seeing how far one builder can push them with disciplined, evidence-gated AI-assisted engineering.
 
 I care less about generating lots of code and more about making the result **testable, reproducible, recoverable, and genuinely useful**.
 
@@ -26,15 +26,6 @@ Open-source local-first AI script-to-audio & storyboard production studio for **
 [![Stars](https://img.shields.io/github/stars/JaySpiffy/GameAssetStudio?style=social)](https://github.com/JaySpiffy/GameAssetStudio)
 
 Open-source local 2D game asset studio: sprites, 4/8-directional **Wan 2.2** animations, 47-tile autotiles, 2D normal-map lighting, game audio/SFX/voice kits, **Godot 4** live-sync, QA pipelines, and **126 MCP tools** for agent-driven game development.
-
-### [Void Reckoning Engine](https://github.com/JaySpiffy/void-reckoning-engine)
-[![Stars](https://img.shields.io/github/stars/JaySpiffy/void-reckoning-engine?style=social)](https://github.com/JaySpiffy/void-reckoning-engine)
-
-Persistent 4X strategy simulation framework with evolving factions, deterministic campaign state, tactical combat replays, terminal HUD, and analytics (**Python** + **Rust** core).
-
-### [Mouse Warp](https://github.com/JaySpiffy/mouse-warp)
-
-GNOME Shell extension for proportional mouse cursor mapping across mixed-size / mixed-DPI monitors — bringing smooth multi-monitor cursor transitions to Linux/Wayland.
 
 ---
 
