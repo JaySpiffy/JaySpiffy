@@ -22,9 +22,7 @@ The long-term goal is to make future games cheaper and faster to build by reusin
 
 A free public beta for local-first script-to-audio production: write or import scripts, prepare voices, generate and review takes, add emotion/SFX/ambience/music, arrange a timeline, and export a finished mix.
 
-### [Void Reckoning Engine](https://github.com/JaySpiffy/void-reckoning-engine)
 
-An experimental persistent 4X campaign and combat simulation framework with evolving factions, strategic AI, campaign economies, tactical combat, reporting, telemetry, and optional Rust/GPU acceleration.
 
 ## How I work
 
