@@ -83,6 +83,8 @@ If you enjoy using these studios or following the experiments, [GitHub Sponsors]
 
 Sponsorship helps cover development time, GPU testing hardware, storage/build infrastructure, release engineering, documentation, and turning internal R&D into polished open-source tools where licensing allows it.
 
+If you need ready-to-use art for a game, [browse my asset packs on itch.io](https://jayspiffy.itch.io/). I make them with Game Asset Studio, and buying a pack is another way to support my work.
+
 There is **no requirement to sponsor** to use any of my open-source projects — a star, useful bug report, demo share, or telling somebody who might find a tool helpful genuinely means a lot too.
 
 More detail: [SUPPORT.md](SUPPORT.md)
