@@ -2,7 +2,7 @@
 
 **I build ambitious local-first creative production studios and game-development automation — mostly solo, with AI as a force multiplier.**
 
-[![Sponsor JaySpiffy](https://img.shields.io/badge/GitHub%20Sponsors-Support%20the%20work-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JaySpiffy)
+[![Sponsor JaySpiffy](https://img.shields.io/badge/GitHub%20Sponsors-Support%20the%20work-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JaySpiffy) [![Game Asset Store on itch.io](https://img.shields.io/badge/itch.io-Game%20Asset%20Store-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://jayspiffy.itch.io/)
 
 I like taking ideas that normally need a full team — multi-track voice & storyboard studios, end-to-end 2D game-asset suites, automated game testing, local GPU pipelines — and seeing how far one builder can push them with disciplined, evidence-gated AI-assisted engineering.
 
