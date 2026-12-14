@@ -37,7 +37,7 @@ Open to **remote or UK hybrid roles, contract product/evaluation work, and colla
 [![Stars](https://img.shields.io/github/stars/JaySpiffy/GameAssetStudio?style=social)](https://github.com/JaySpiffy/GameAssetStudio)
 
 <p align="center">
-  <a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/readme-banner.gif" width="760" alt="Spiffy Asset Studio showcase: animated characters, props and playable Godot 4 scenes"/></a>
+  <a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/readme-banner.gif?v=131" width="760" alt="Spiffy Asset Studio 1.3.1 workflow: prompt to High Detail 2D Ember Fox, single-frame reroll repair, locked camera angles, 2D lighting, and live Godot 4.6 gameplay"/></a>
 </p>
 
 <table>
@@ -50,7 +50,7 @@ Open to **remote or UK hybrid roles, contract product/evaluation work, and colla
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/JaySpiffy/GameAssetStudio"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/spiffy-asset-library.jpg" alt="Spiffy Asset Studio Asset Library"/></a><br/><sub><b>Spiffy Asset Studio UI</b> · local asset library &amp; review queue</sub></td>
+    <td width="50%"><a href="https://github.com/JaySpiffy/GameAssetStudio"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/spiffy-asset-library.jpg?v=131" alt="Spiffy Asset Studio 1.3.1 Asset Library"/></a><br/><sub><b>Spiffy Asset Studio 1.3.1 UI</b> · local GPU ready &amp; 10 approved painted assets</sub></td>
     <td width="50%"><a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/game-moonrise-market.jpg" alt="Moonrise Market running in Godot 4"/></a><br/><sub><b>Godot 4 Export</b> · playable shop prototype using Studio assets</sub></td>
   </tr>
 </table>
