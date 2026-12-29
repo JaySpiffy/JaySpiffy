@@ -23,15 +23,12 @@ This film previews **1.4 in development**. The creatures, animations, effects, s
 
 **[Get the public Community release](https://github.com/JaySpiffy/GameAssetStudio/releases/latest)** to create sprites, fix individual poses and export assets for Godot 4 or Unity. Local generation needs [compatible hardware](https://github.com/JaySpiffy/GameAssetStudio#hardware--compatibility), with no required subscription or generation credits.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/anim-pippin-hover.gif" width="200" alt="Pippin hover loop"/></a><br/><sub><b>Flying Creature</b> · hover loop</sub></td>
-    <td align="center" width="33%"><a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/anim-brine-idle.gif" width="200" alt="Brine lighthouse keeper idle loop"/></a><br/><sub><b>Humanoid</b> · Wan 2.2 idle loop</sub></td>
-    <td align="center" width="33%"><a href="https://spiffyassetstudio.com/#lab"><img src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/images/anim-tideglass-swim.gif" width="200" alt="Tideglass lanternfish swim cycle"/></a><br/><sub><b>Swimming Creature</b> · swim cycle</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/showcase/moonfire.mp4"><img width="48%" src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/showcase/moonfire.jpg" alt="Moonfire the fox, from prompt to sprite cutout"/></a>
+  <a href="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/showcase/cinder.mp4"><img width="48%" src="https://raw.githubusercontent.com/JaySpiffy/GameAssetStudio/main/docs/showcase/cinder.jpg" alt="Animating Cinder the dragon"/></a>
+</p>
 
-<sub>AI-generated examples made with Spiffy Asset Studio. <a href="https://spiffyassetstudio.com/#lab">Explore the public showcase</a>.</sub>
+<sub>AI-generated art made with Spiffy. Watch the sprite cutout and animation examples above or <a href="https://spiffyassetstudio.com/#lab">explore the showcase</a>.</sub>
 
 ## Draft to Take
 
@@ -41,12 +38,10 @@ This film previews **1.4 in development**. The creatures, animations, effects, s
 
 Turn a script into a recording, direct each speaker and mix dialogue, ambience and effects on a timeline. [Listen to the samples](https://github.com/JaySpiffy/draft-to-take#listen-first) or [see the latest release](https://github.com/JaySpiffy/draft-to-take/releases/latest).
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/JaySpiffy/draft-to-take"><img src="https://raw.githubusercontent.com/JaySpiffy/draft-to-take/main/screenshots/01-script-canvas.png" alt="Draft to Take Script Canvas"/></a><br/><sub><b>Script Canvas — Cast, Direct &amp; Review Takes</b></sub></td>
-    <td width="50%"><a href="https://github.com/JaySpiffy/draft-to-take"><img src="https://raw.githubusercontent.com/JaySpiffy/draft-to-take/main/screenshots/02-script-canvas-timeline.png" alt="Draft to Take Multi-Track Timeline"/></a><br/><sub><b>Embedded Multi-Track Timeline &amp; Storyboard</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/JaySpiffy/draft-to-take"><img width="48%" src="https://raw.githubusercontent.com/JaySpiffy/draft-to-take/main/screenshots/01-script-canvas.png" alt="Draft to Take Script Canvas"/></a>
+  <a href="https://github.com/JaySpiffy/draft-to-take"><img width="48%" src="https://raw.githubusercontent.com/JaySpiffy/draft-to-take/main/screenshots/02-script-canvas-timeline.png" alt="Draft to Take Multi-Track Timeline"/></a>
+</p>
 
 ## Support the work
 
